@@ -1,0 +1,54 @@
+body {
+    background-color: #162a39; /* Navy background from Dash City palette */
+    font-family: Arial, sans-serif;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+.header {
+    background-color: #d7d1c1;
+    color: #162a39;
+    padding: 20px;
+    border-bottom: 4px solid #c59247;
+}
+
+.nav-link {
+    color: #162a39;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.game-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 5px solid #c59247; /* Gold Border */
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.5);
+}
+
+.score-board {
+    color: #162a39;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#gameCanvas {
+    background-color: #f8f8f8;
+    border: 2px solid #ddd;
+    display: block;
+}
+
+.instructions {
+    color: #162a39;
+    margin-top: 15px;
+    font-size: 14px;
+}

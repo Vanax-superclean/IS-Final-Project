@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dash City Saxone Quartet | About</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        /* Specific styles for the Quartet members */
+        .member-container {
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            margin: 40px 0;
+            flex-wrap: wrap;
+        }
+        .member-card {
+            width: 20%; /* Adjusted for four members */
+            margin: 10px;
+        }
+        .member-card img {
+            width: 100%;
+            max-width: 150px;
+            height: auto;
+            border-radius: 50%; /* Makes the images circular */
+            border: 3px solid var(--color-dark);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        .member-card h3 {
+            margin-bottom: 5px;
+            color: var(--color-accent);
+        }
+        .member-card p {
+            margin-top: 0;
+            font-style: italic;
+        }
+        @media (max-width: 768px) {
+            .member-card {
+                width: 45%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="../images/Logo.jpg" alt="Dash City Saxone Quartet Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../quartet.html">Home</a></li>
+                <li><a href="performances.html">Performances</a></li>
+                <li class="current-page"><a href="about.html">About The Group</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content-area" id="about-content">
+        <h1 style="text-align: center;">About the Quartet</h1>
+
+        <div class="member-container">
+            <div class="member-card">
+                <img src="../images/Richard Tolbert.jpg" alt="Richard Tolbert">
+                <h3>Richard Tolbert</h3>
+                <p>Soprano Saxophone</p>
+            </div>
+            <div class="member-card">
+                <img src="../images/Gloria Hughes.jpg" alt="Gloria Hughes">
+                <h3>Gloria Hughes</h3>
+                <p>Alto Saxophone</p>
+            </div>
+            <div class="member-card">
+                <img src="../images/Lee Covington.jpg" alt="Lee Covington">
+                <h3>Lee Covington</h3>
+                <p>Tenor Saxophone</p>
+            </div>
+            <div class="member-card">
+                <img src="../images/Chris Center.jpg" alt="Chris Center">
+                <h3>Chris Center</h3>
+                <p>Baritone Saxophone</p>
+            </div>
+        </div>
+
+        <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+            The Dash City Saxophone Quartet captivates audiences with a dynamic blend of classical, jazz, and contemporary renditions of beloved music. With a commitment to quality and bringing joy to listeners, the group perfoms in venues across the greater Winston-Salem area. Between original compositions written by members and arrangements of popular pieces, the Dash City Saxophone Quartet offers a unique and memorable musical experience for all.
+        </p>
+    </div>
+
+    <footer>
+        &copy; 2025 Dash City Saxone Quartet
+    </footer>
+</body>
+</html>

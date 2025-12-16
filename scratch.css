@@ -1,0 +1,126 @@
+
+
+body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1 {
+    font-size: 15px;
+    color: darkgray;
+    font-weight: bold;
+}
+
+h2 {
+    font-size: 13px;
+    color: gray;
+    font-family: 'Times New Roman', Times, serif;
+    margin-right: 10px;
+}
+
+h3 {
+    font-size: 16px;
+    color: dimgray;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 10px;
+}
+
+.header {
+    background-color: rgb(167, 167, 167); 
+    padding: 15px;
+    text-align: center;
+    border-bottom: 3px solid gray;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto; 
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.section-box {
+    background-color: white; 
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px gray;
+    margin-bottom: 20px;
+}
+
+.resume-content {
+    flex: 2;
+    min-width: 400px;
+}
+
+.embed-content {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.embed-item {
+    height: 300px;
+    width: 400px;
+}
+
+.tableau-embed {
+    text-align: center; 
+    height: 300px; 
+    width: 400px;
+    overflow: hidden;
+}
+
+.embed-item iframe {
+    width: 100%;
+    height: 80%;
+    border: none;
+    display: block; 
+    margin: 0 auto;
+}
+
+.embed-title {
+    font-size: 18px;
+    color: #333; 
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.contact-info {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 3px solid darkgray;
+    padding-bottom: 10px;
+}
+li {
+    margin-bottom: 8px;
+    text-align: center;
+}
+.footer-link-container {
+    width: 100%; /* Ensure it spans the whole page width */
+    text-align: center; /* Crucial for centering the block element */
+    margin: 30px 0; 
+    padding: 10px;
+}
+
+/* Style for the link itself */
+.footer-link {
+    font-weight: bold; 
+    color: dimgray; 
+    text-decoration: none;
+    /* Display as an inline-block to accept text-align: center from the parent */
+    display: inline-block; 
+    padding: 10px 20px;
+    border: 1px solid #ccc; /* Optional: adds a visual border */
+    border-radius: 5px;
+}
+
+.footer-link:hover {
+    background-color: #eee;
+    text-decoration: underline;
+}
